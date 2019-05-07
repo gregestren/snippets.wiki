@@ -65,7 +65,7 @@ Target //tt:test up-to-date:
   bazel-bin/tt/test
 INFO: Build completed successfully, 2 total actions
  
-#### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### 
+#### #### #### #### #### #### #### #### #### #### #### #### ####
 $  bazel-bin/tt/test.runfiles/tt/bin
 Binary on compilation mode=opt
 ```
