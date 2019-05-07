@@ -23,7 +23,7 @@ cc_binary(
     copts = ["-DCOMPILATION_MODE=\\\"$(COMPILATION_MODE)\\\""],
 )
  
-#### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### 
+#### #### #### #### #### #### #### #### #### #### #### #### #### #### 
 $  cat tt/defs.bzl
 def _impl(ctx):
     return [
@@ -49,7 +49,7 @@ transitioning_rule = rule(
     },
 )
  
-#### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### 
+#### #### #### #### #### #### #### #### #### #### #### #### #### 
 $  cat tt/bin.cc 
 #include <iostream>
  
@@ -57,7 +57,7 @@ int main(int argc, char** argv) {
   std::cout << "Binary on compilation mode=" << COMPILATION_MODE << "\n";
 }
  
-#### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### #### 
+#### #### #### #### #### #### #### #### #### #### #### #### ####
 $  bazel build  //tt:test --compilation_mode=fastbuild
 INFO: Analysed target //tt:test (0 packages loaded, 0 targets configured).
 INFO: Found 1 target...
